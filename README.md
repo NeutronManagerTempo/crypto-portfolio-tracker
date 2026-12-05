@@ -2,7 +2,7 @@
 
 A free desktop app to see all your crypto in one place and get a rough tax number at the end of the year. It connects to exchanges by API key or reads public wallet addresses, then builds one clean portfolio view.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/crypto-portfolio-tracker?color=2ea44f&label=release)](https://github.com/nordbyte/crypto-portfolio-tracker/releases/latest)
+[![Release](https://img.shields.io/github/v/release/NeutronManagerTempo/crypto-portfolio-tracker?color=2ea44f&label=release)](https://github.com/NeutronManagerTempo/crypto-portfolio-tracker/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/crypto-portfolio-tracker/releases/latest)
 
