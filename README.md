@@ -157,3 +157,4 @@ New signed apps still get a SmartScreen prompt for a while. Click More info and 
 MIT. See [LICENSE](LICENSE).
 
 The tax report is a helper. It is not a substitute for an accountant.
+ 
